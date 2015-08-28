@@ -1,25 +1,15 @@
-Data files used in this project:
+Data files used in this app:
 
-__Engineering CLA+ data.csv__  
-CLA+ scores, subscores, and demographic info for consenting engineering students that wrote the CLA test. Columns used:
-
-<table>
-<tr>
-<td>studentid</td>
-<td>year</td>
-<td>score_total</td>
-</tr>
-</table>
-
-__Engineering Student Info.csv__  
-Engineering student info, including disciplines. Joined with CLA scores by ```studentid``` and ```year```. Columns used:
+__ENG CAT 1-2.csv__  
+CAT scores and student info for students that wrote the CAT in first and second year. Columns used:
 
 <table>
 <tr>
 <td>studentid</td>
-<td>year</td>
-<td>plan</td>
 <td>course</td>
-<td>semester</td>
+<td>discipline</td>
+<td>score</td>
 </tr>
 </table>
+
+A column with year(first or second) is added in the code after data is filtered by course (101 is first year, 200 is second year).
